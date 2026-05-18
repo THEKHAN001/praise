@@ -873,3 +873,95 @@ export const sermons = [
       "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200&auto=format&fit=crop",
   },
 ];
+
+export const mockGroups: StatCardData[] = [
+  {
+    label: "Total Members",
+    value: "24,512",
+    icon: "Users",
+    color: "blue",
+    change: "+12%",
+    up: true,
+  },
+  {
+    label: "Attendance Today",
+    value: "1,084",
+    icon: "ShoppingCart",
+    color: "green",
+    change: "+4.3%",
+    up: true,
+  },
+  {
+    label: "Total Donations",
+    value: "$98.4k",
+    icon: "DollarSign",
+    color: "amber",
+    change: "-2.1%",
+    up: false,
+  },
+  {
+    label: "Upcoming Events",
+    value: "3,290",
+    icon: "Activity",
+    color: "violet",
+    change: "+8.7%",
+    up: true,
+  },
+];
+
+export const cellGroups = [
+  {
+    name: "Victory Cell",
+    location: "Accra Main - Area 4",
+    leader: "Kofi Mensah",
+    members: "18 Active Members",
+    meeting: "Wednesdays, 6:30 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Shining Light",
+    location: "East Legon Branch",
+    leader: "Ama Serwaa",
+    members: "12 Active Members",
+    meeting: "Fridays, 7:00 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Zion Gate",
+    location: "Digital / Online",
+    leader: "Dr. Samuel Boateng",
+    members: "25 Active Members",
+    meeting: "Sundays, 8:00 PM (Zoom)",
+    status: "On Break",
+    image:
+      "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Grace Point",
+    location: "Legon Campus",
+    leader: "Eunice Tetteh",
+    members: "15 Active Members",
+    meeting: "Tuesdays, 5:00 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Bethel Home",
+    location: "Tema Community 5",
+    leader: "Elder David Arhin",
+    members: "9 Active Members",
+    meeting: "Saturdays, 5:00 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop",
+  },
+];
