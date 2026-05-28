@@ -1,5 +1,5 @@
 import type { AttendanceRecord, StatCardData } from "@/types/stats";
-import { UserPlus, CalendarCheck, Wallet } from "lucide-react";
+import { UserPlus, CalendarCheck, Wallet, Megaphone, Music2, Wrench, Bell } from "lucide-react";
 
 export const mockDashboard: StatCardData[] = [
   {
@@ -963,5 +963,79 @@ export const cellGroups = [
     status: "Active",
     image:
       "https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop",
+  },
+];
+
+export const mockAnnoucements: StatCardData[] = [
+  {
+    label: "Total Members",
+    value: "24,512",
+    icon: "Users",
+    color: "blue",
+    change: "+12%",
+    up: true,
+  },
+  {
+    label: "Attendance Today",
+    value: "1,084",
+    icon: "ShoppingCart",
+    color: "green",
+    change: "+4.3%",
+    up: true,
+  },
+  {
+    label: "Total Donations",
+    value: "$98.4k",
+    icon: "DollarSign",
+    color: "amber",
+    change: "-2.1%",
+    up: false,
+  }
+];
+
+export const announcements = [
+  {
+    title: "Annual Harvest Thanksgiving",
+    description:
+      "We are thrilled to invite everyone to our annual celebration of gratitude. Join us for a special service filled with music, testimony, and community as we honor the season's blessings.",
+    date: "Oct 12, 2023",
+    author: "Posted by Admin",
+    tag: "All Members",
+    icon: Megaphone,
+    color: "bg-violet-100 text-violet-700",
+  },
+
+  {
+    title: "Choir Rehearsal Schedule Change",
+    description:
+      "Due to the upcoming regional conference, choir rehearsals will move from Friday evenings to Thursday at 6:00 PM for the remainder of this month.",
+    date: "Oct 10, 2023",
+    author: "Posted by Minister K.",
+    tag: "Choir",
+    icon: Music2,
+    color: "bg-purple-100 text-purple-700",
+  },
+
+  {
+    title: "Main Hall Maintenance",
+    description:
+      "Scheduled maintenance for the sound system and lighting grid in the Main Hall will take place this Tuesday from 9:00 AM to 3:00 PM. Access will be restricted.",
+    date: "Oct 08, 2023",
+    author: "Posted by Operations",
+    tag: "Internal Staff",
+    icon: Wrench,
+    color: "bg-orange-100 text-orange-700",
+  },
+
+  {
+    title: "Emergency Weather Alert",
+    description:
+      "All evening fellowships are canceled tonight due to heavy storm warnings. Please stay safe and check back for updates regarding tomorrow's morning service.",
+    date: "Oct 05, 2023",
+    author: "",
+    tag: "Urgent",
+    icon: Bell,
+    color: "bg-blue-900 text-white",
+    highlighted: true,
   },
 ];
