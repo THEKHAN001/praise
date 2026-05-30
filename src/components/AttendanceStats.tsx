@@ -1,4 +1,4 @@
-import { Users, UserCheck, Users2 } from "lucide-react";
+import { Users, Mars, Venus, ChartLine } from "lucide-react";
 import type { AttendanceRecord } from "@/types/stats";
 
 interface AttendanceStatsProps {
@@ -26,21 +26,21 @@ export default function AttendanceStats({ records }: AttendanceStatsProps) {
     {
       label: "Men",
       value: totalMen.toLocaleString(),
-      icon: UserCheck,
+      icon: Mars,
       color: "text-emerald-500",
       bgColor: "bg-emerald-50",
     },
     {
       label: "Women",
       value: totalWomen.toLocaleString(),
-      icon: Users2,
+      icon: Venus,
       color: "text-rose-500",
       bgColor: "bg-rose-50",
     },
     {
       label: "Average",
       value: avgAttendance.toLocaleString(),
-      icon: UserCheck,
+      icon: ChartLine,
       color: "text-violet-500",
       bgColor: "bg-violet-50",
     },

@@ -38,6 +38,8 @@ export interface StatCardData {
   up: boolean;
 }
 
+export type StatCardMetricData = Omit<StatCardData, "label" | "icon" | "color">;
+
 export interface AttendanceRecord {
   id: string;
   date: string;

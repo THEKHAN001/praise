@@ -19,7 +19,7 @@ import {
   Banknote,
   HandHeart,
   Handshake,
-  Circle,
+  Badge,
 } from "lucide-react";
 
 import type { IconKey, ColorKey, StatCardData } from "@/types/stats";
@@ -50,7 +50,7 @@ const ICON_REGISTRY = {
 } as const;
 
 // Fallback icon for invalid backend values
-const FALLBACK_ICON = Circle;
+const FALLBACK_ICON = Badge;
 
 // ─── Color Registry ───────────────────────────────────────────────────────────
 
@@ -80,7 +80,6 @@ const STAT_COLORS: Record<ColorKey, { iconClass: string }> = {
 
 const DEFAULT_STAT_COLOR = STAT_COLORS.blue;
 
-// ─── Component ────────────────────────────────────────────────────────────────
 
 export default function StatCard({
   label,
@@ -98,17 +97,14 @@ export default function StatCard({
 
   return (
     <div className="relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-5 flex flex-col gap-3">
-      {/* Icon + Label */}
       <div className="flex items-center gap-2">
         <Icon size={18} strokeWidth={1.75} className={iconClass} aria-hidden />
 
         <span className="text-sm text-gray-500">{label}</span>
       </div>
 
-      {/* Value */}
       <p className="text-2xl font-medium leading-none text-gray-900">{value}</p>
 
-      {/* Change */}
       <span
         className={`flex items-center gap-1 text-xs ${
           up ? "text-emerald-600" : "text-rose-600"
@@ -118,7 +114,6 @@ export default function StatCard({
         {change} vs last period
       </span>
 
-      {/* Watermark */}
       <Icon
         size={72}
         strokeWidth={1}

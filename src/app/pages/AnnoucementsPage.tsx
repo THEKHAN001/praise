@@ -1,14 +1,25 @@
 import StatCard from "@/components/StatsCard";
 import { announcements, mockAnnoucements } from "@/data/mockData";
 
-import {
-  Calendar,
-  Clock3,
-  Edit,
-  Plus,
-  Trash2,
-} from "lucide-react";
+import { Calendar, Clock3, Edit, Plus, Trash2 } from "lucide-react";
 
+const announcementStats = [
+  {
+    label: "Active Broadcasts",
+    icon: "Send" as const,
+    color: "blue" as const,
+  },
+  {
+    label: "Engagement Rate",
+    icon: "Eye" as const,
+    color: "purple" as const,
+  },
+  {
+    label: "Scheduled Next",
+    icon: "Clock" as const,
+    color: "amber" as const,
+  },
+];
 
 export default function AnnoucementsPage() {
   return (
@@ -16,13 +27,10 @@ export default function AnnoucementsPage() {
       {/* Header */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
         <div>
-          <h1 className="text-4xl font-bold text-gray-900">
-            Announcements
-          </h1>
+          <h1 className="text-4xl font-bold text-gray-900">Announcements</h1>
 
           <p className="mt-2 text-gray-500">
-            Manage and broadcast communications to your
-            congregation.
+            Manage and broadcast communications to your congregation.
           </p>
         </div>
 
@@ -33,9 +41,9 @@ export default function AnnoucementsPage() {
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {mockAnnoucements.map((stat) => (
-          <StatCard key={stat.label} {...stat} />
+      <div className="grid gap-4 grid-flow-col auto-cols-fr">
+        {announcementStats.map((card, index) => (
+          <StatCard key={card.label} {...card} {...mockAnnoucements[index]} />
         ))}
       </div>
 
@@ -124,9 +132,7 @@ export default function AnnoucementsPage() {
 
       {/* Pagination */}
       <div className="flex flex-col items-center justify-center gap-5 py-6">
-        <p className="text-sm text-gray-500">
-          Showing 4 of 12 announcements
-        </p>
+        <p className="text-sm text-gray-500">Showing 4 of 12 announcements</p>
 
         <div className="flex items-center gap-3">
           <button className="flex h-10 w-10 items-center justify-center rounded-xl border bg-white hover:bg-gray-50">

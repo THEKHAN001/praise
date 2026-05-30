@@ -1,12 +1,25 @@
 import StatCard from "@/components/StatsCard";
 import { mockFinance, transactions } from "@/data/mockData";
 
-import {
-  Download,
-  Filter,
-  MoreVertical,
-  Plus,
-} from "lucide-react";
+import { Download, Filter, MoreVertical, Plus } from "lucide-react";
+
+const financeStats = [
+  {
+    label: "Total Tithes (Month)",
+    icon: "Banknote" as const,
+    color: "blue" as const,
+  },
+  {
+    label: "Total Offerings (Month)",
+    icon: "HandHeart" as const,
+    color: "cyan" as const,
+  },
+  {
+    label: "Other Donations",
+    icon: "Handshake" as const,
+    color: "cyan" as const,
+  },
+];
 
 export default function FinancePage() {
   return (
@@ -14,9 +27,7 @@ export default function FinancePage() {
       {/* Header */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
         <div>
-          <h1 className="text-4xl font-bold text-gray-900">
-            Finance
-          </h1>
+          <h1 className="text-4xl font-bold text-gray-900">Finance</h1>
 
           <p className="mt-1 text-gray-500">
             Manage and monitor tithes, offerings, and donations.
@@ -37,9 +48,9 @@ export default function FinancePage() {
       </div>
 
       {/* Stats */}
-      <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        {mockFinance.map((stat) => (
-          <StatCard key={stat.label} {...stat} />
+      <div className="mb-6 grid gap-4 grid-flow-col auto-cols-fr">
+        {financeStats.map((card, index) => (
+          <StatCard key={card.label} {...card} {...mockFinance[index]} />
         ))}
       </div>
 
@@ -93,18 +104,13 @@ export default function FinancePage() {
               <th className="px-6 py-4">Type</th>
               <th className="px-6 py-4">Date</th>
               <th className="px-6 py-4">Payment Method</th>
-              <th className="px-6 py-4 text-right">
-                Actions
-              </th>
+              <th className="px-6 py-4 text-right">Actions</th>
             </tr>
           </thead>
 
           <tbody>
             {transactions.map((transaction) => (
-              <tr
-                key={transaction.name}
-                className="border-t text-sm"
-              >
+              <tr key={transaction.name} className="border-t text-sm">
                 <td className="px-6 py-4">
                   <div className="flex items-center gap-3">
                     <div className="flex h-10 w-10 items-center justify-center rounded-full bg-violet-100 text-xs font-bold text-violet-700">
@@ -127,9 +133,7 @@ export default function FinancePage() {
                   </span>
                 </td>
 
-                <td className="px-6 py-4 text-gray-500">
-                  {transaction.date}
-                </td>
+                <td className="px-6 py-4 text-gray-500">{transaction.date}</td>
 
                 <td className="px-6 py-4 text-gray-500">
                   {transaction.method}
@@ -147,9 +151,7 @@ export default function FinancePage() {
 
         {/* Footer */}
         <div className="flex items-center justify-between border-t px-6 py-4">
-          <p className="text-sm text-gray-500">
-            Showing 5 of 124 transactions
-          </p>
+          <p className="text-sm text-gray-500">Showing 5 of 124 transactions</p>
 
           <div className="flex items-center gap-2">
             <button className="flex h-9 w-9 items-center justify-center rounded-lg border text-sm">
@@ -171,14 +173,11 @@ export default function FinancePage() {
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
         {/* Financial Health */}
         <div className="rounded-3xl bg-blue-900 p-8 text-white shadow-lg">
-          <h2 className="text-3xl font-bold">
-            Financial Health
-          </h2>
+          <h2 className="text-3xl font-bold">Financial Health</h2>
 
           <p className="mt-4 max-w-md text-blue-100">
-            October tithes have exceeded the quarterly goal
-            by 15.2%. We recommend allocating a portion to
-            the building fund project.
+            October tithes have exceeded the quarterly goal by 15.2%. We
+            recommend allocating a portion to the building fund project.
           </p>
 
           <button className="mt-8 rounded-xl bg-white px-5 py-3 text-sm font-medium text-blue-900">
@@ -193,19 +192,14 @@ export default function FinancePage() {
           </h2>
 
           <p className="mt-4 max-w-sm text-gray-500">
-            Download a comprehensive breakdown of all
-            financial records including member notes and
-            audit trails.
+            Download a comprehensive breakdown of all financial records
+            including member notes and audit trails.
           </p>
 
           <div className="mt-8 flex items-center gap-6">
-            <button className="font-medium text-blue-900">
-              PDF
-            </button>
+            <button className="font-medium text-blue-900">PDF</button>
 
-            <button className="font-medium text-blue-900">
-              Excel
-            </button>
+            <button className="font-medium text-blue-900">Excel</button>
           </div>
         </div>
       </div>

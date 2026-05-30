@@ -1,14 +1,30 @@
 import StatCard from "@/components/StatsCard";
 import { cellGroups, mockGroups } from "@/data/mockData";
 
-import {
-  Clock3,
-  MapPin,
-  MoreVertical,
-  Plus,
-  User,
-  Users,
-} from "lucide-react";
+import { Clock3, MapPin, MoreVertical, Plus, User, Users } from "lucide-react";
+
+const groupStats = [
+  {
+    label: "Total Groups",
+    icon: "Users2" as const,
+    color: "blue" as const,
+  },
+  {
+    label: "Active Members",
+    icon: "UserCheck" as const,
+    color: "blue" as const,
+  },
+  {
+    label: "New Conversions",
+    icon: "Sparkles" as const,
+    color: "purple" as const,
+  },
+  {
+    label: "Upcoming Meetings",
+    icon: "CalendarDays" as const,
+    color: "amber" as const,
+  },
+];
 
 export default function CellGroupsPage() {
   return (
@@ -16,13 +32,10 @@ export default function CellGroupsPage() {
       {/* Header */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
         <div>
-          <h1 className="text-4xl font-bold text-gray-900">
-            Cell Groups
-          </h1>
+          <h1 className="text-4xl font-bold text-gray-900">Cell Groups</h1>
 
           <p className="mt-2 max-w-2xl text-gray-500">
-            Manage and monitor the growth of your
-            spiritual community hubs.
+            Manage and monitor the growth of your spiritual community hubs.
           </p>
         </div>
 
@@ -40,9 +53,9 @@ export default function CellGroupsPage() {
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        {mockGroups.map((stat) => (
-          <StatCard key={stat.label} {...stat} />
+      <div className="grid gap-4 grid-flow-col auto-cols-fr">
+        {groupStats.map((card, index) => (
+          <StatCard key={card.label} {...card} {...mockGroups[index]} />
         ))}
       </div>
 
@@ -63,9 +76,7 @@ export default function CellGroupsPage() {
 
               <div
                 className={`absolute left-4 top-4 rounded-full px-3 py-1 text-xs font-semibold text-white ${
-                  group.status === "Active"
-                    ? "bg-violet-600"
-                    : "bg-gray-500"
+                  group.status === "Active" ? "bg-violet-600" : "bg-gray-500"
                 }`}
               >
                 {group.status}
@@ -81,9 +92,7 @@ export default function CellGroupsPage() {
                     {group.name}
                   </h2>
 
-                  <p className="mt-1 text-sm text-gray-500">
-                    {group.location}
-                  </p>
+                  <p className="mt-1 text-sm text-gray-500">{group.location}</p>
                 </div>
 
                 <button className="rounded-lg p-2 hover:bg-gray-100">
@@ -104,9 +113,7 @@ export default function CellGroupsPage() {
                       Leader
                     </p>
 
-                    <p className="font-medium text-gray-900">
-                      {group.leader}
-                    </p>
+                    <p className="font-medium text-gray-900">{group.leader}</p>
                   </div>
                 </div>
 
@@ -121,9 +128,7 @@ export default function CellGroupsPage() {
                       Members
                     </p>
 
-                    <p className="font-medium text-gray-900">
-                      {group.members}
-                    </p>
+                    <p className="font-medium text-gray-900">{group.members}</p>
                   </div>
                 </div>
 
@@ -138,9 +143,7 @@ export default function CellGroupsPage() {
                       Meeting Time
                     </p>
 
-                    <p className="font-medium text-gray-900">
-                      {group.meeting}
-                    </p>
+                    <p className="font-medium text-gray-900">{group.meeting}</p>
                   </div>
                 </div>
               </div>
@@ -164,8 +167,7 @@ export default function CellGroupsPage() {
           </h2>
 
           <p className="mt-3 max-w-xs text-gray-500">
-            Establish a new spiritual hub for church
-            growth.
+            Establish a new spiritual hub for church growth.
           </p>
         </div>
       </div>
