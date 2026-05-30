@@ -272,6 +272,142 @@ export const transactions = [
   },
 ];
 
+export const sermons = [
+  {
+    title: "Walking in Victory",
+    preacher: "Rev. Dr. Samuel Mensah",
+    date: "Oct 15, 2023",
+    category: "Faith",
+    duration: "42:15",
+    image:
+      "https://images.unsplash.com/photo-1507692049790-de58290a4334?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    title: "The Overflow of Grace",
+    preacher: "Pastor Enoch Adeboye",
+    date: "Oct 08, 2023",
+    category: "Grace",
+    duration: "58:30",
+    image:
+      "https://images.unsplash.com/photo-1514894786521-15d0e6c6d50d?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    title: "Leadership & Legacy",
+    preacher: "Bishop T.D. Jakes",
+    date: "Oct 01, 2023",
+    category: "Leadership",
+    duration: "35:02",
+    image:
+      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200&auto=format&fit=crop",
+  },
+];
+
+export const cellGroups = [
+  {
+    name: "Victory Cell",
+    location: "Accra Main - Area 4",
+    leader: "Kofi Mensah",
+    members: "18 Active Members",
+    meeting: "Wednesdays, 6:30 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Shining Light",
+    location: "East Legon Branch",
+    leader: "Ama Serwaa",
+    members: "12 Active Members",
+    meeting: "Fridays, 7:00 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Zion Gate",
+    location: "Digital / Online",
+    leader: "Dr. Samuel Boateng",
+    members: "25 Active Members",
+    meeting: "Sundays, 8:00 PM (Zoom)",
+    status: "On Break",
+    image:
+      "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Grace Point",
+    location: "Legon Campus",
+    leader: "Eunice Tetteh",
+    members: "15 Active Members",
+    meeting: "Tuesdays, 5:00 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+  },
+
+  {
+    name: "Bethel Home",
+    location: "Tema Community 5",
+    leader: "Elder David Arhin",
+    members: "9 Active Members",
+    meeting: "Saturdays, 5:00 PM",
+    status: "Active",
+    image:
+      "https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop",
+  },
+];
+
+export const announcements = [
+  {
+    title: "Annual Harvest Thanksgiving",
+    description:
+      "We are thrilled to invite everyone to our annual celebration of gratitude. Join us for a special service filled with music, testimony, and community as we honor the season's blessings.",
+    date: "Oct 12, 2023",
+    author: "Posted by Admin",
+    tag: "All Members",
+    icon: Megaphone,
+    color: "bg-violet-100 text-violet-700",
+  },
+
+  {
+    title: "Choir Rehearsal Schedule Change",
+    description:
+      "Due to the upcoming regional conference, choir rehearsals will move from Friday evenings to Thursday at 6:00 PM for the remainder of this month.",
+    date: "Oct 10, 2023",
+    author: "Posted by Minister K.",
+    tag: "Choir",
+    icon: Music2,
+    color: "bg-purple-100 text-purple-700",
+  },
+
+  {
+    title: "Main Hall Maintenance",
+    description:
+      "Scheduled maintenance for the sound system and lighting grid in the Main Hall will take place this Tuesday from 9:00 AM to 3:00 PM. Access will be restricted.",
+    date: "Oct 08, 2023",
+    author: "Posted by Operations",
+    tag: "Internal Staff",
+    icon: Wrench,
+    color: "bg-orange-100 text-orange-700",
+  },
+
+  {
+    title: "Emergency Weather Alert",
+    description:
+      "All evening fellowships are canceled tonight due to heavy storm warnings. Please stay safe and check back for updates regarding tomorrow's morning service.",
+    date: "Oct 05, 2023",
+    author: "",
+    tag: "Urgent",
+    icon: Bell,
+    color: "bg-blue-900 text-white",
+    highlighted: true,
+  },
+];
+
 export const attendanceRecords: AttendanceRecord[] = [
   // June records (30 days)
   {
@@ -853,141 +989,5 @@ export const attendanceRecords: AttendanceRecord[] = [
     womenCount: 64,
     totalAttendance: 119,
     notes: "Sunday main service",
-  },
-];
-
-export const sermons = [
-  {
-    title: "Walking in Victory",
-    preacher: "Rev. Dr. Samuel Mensah",
-    date: "Oct 15, 2023",
-    category: "Faith",
-    duration: "42:15",
-    image:
-      "https://images.unsplash.com/photo-1507692049790-de58290a4334?q=80&w=1200&auto=format&fit=crop",
-  },
-
-  {
-    title: "The Overflow of Grace",
-    preacher: "Pastor Enoch Adeboye",
-    date: "Oct 08, 2023",
-    category: "Grace",
-    duration: "58:30",
-    image:
-      "https://images.unsplash.com/photo-1514894786521-15d0e6c6d50d?q=80&w=1200&auto=format&fit=crop",
-  },
-
-  {
-    title: "Leadership & Legacy",
-    preacher: "Bishop T.D. Jakes",
-    date: "Oct 01, 2023",
-    category: "Leadership",
-    duration: "35:02",
-    image:
-      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200&auto=format&fit=crop",
-  },
-];
-
-export const cellGroups = [
-  {
-    name: "Victory Cell",
-    location: "Accra Main - Area 4",
-    leader: "Kofi Mensah",
-    members: "18 Active Members",
-    meeting: "Wednesdays, 6:30 PM",
-    status: "Active",
-    image:
-      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop",
-  },
-
-  {
-    name: "Shining Light",
-    location: "East Legon Branch",
-    leader: "Ama Serwaa",
-    members: "12 Active Members",
-    meeting: "Fridays, 7:00 PM",
-    status: "Active",
-    image:
-      "https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop",
-  },
-
-  {
-    name: "Zion Gate",
-    location: "Digital / Online",
-    leader: "Dr. Samuel Boateng",
-    members: "25 Active Members",
-    meeting: "Sundays, 8:00 PM (Zoom)",
-    status: "On Break",
-    image:
-      "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop",
-  },
-
-  {
-    name: "Grace Point",
-    location: "Legon Campus",
-    leader: "Eunice Tetteh",
-    members: "15 Active Members",
-    meeting: "Tuesdays, 5:00 PM",
-    status: "Active",
-    image:
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
-  },
-
-  {
-    name: "Bethel Home",
-    location: "Tema Community 5",
-    leader: "Elder David Arhin",
-    members: "9 Active Members",
-    meeting: "Saturdays, 5:00 PM",
-    status: "Active",
-    image:
-      "https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop",
-  },
-];
-
-export const announcements = [
-  {
-    title: "Annual Harvest Thanksgiving",
-    description:
-      "We are thrilled to invite everyone to our annual celebration of gratitude. Join us for a special service filled with music, testimony, and community as we honor the season's blessings.",
-    date: "Oct 12, 2023",
-    author: "Posted by Admin",
-    tag: "All Members",
-    icon: Megaphone,
-    color: "bg-violet-100 text-violet-700",
-  },
-
-  {
-    title: "Choir Rehearsal Schedule Change",
-    description:
-      "Due to the upcoming regional conference, choir rehearsals will move from Friday evenings to Thursday at 6:00 PM for the remainder of this month.",
-    date: "Oct 10, 2023",
-    author: "Posted by Minister K.",
-    tag: "Choir",
-    icon: Music2,
-    color: "bg-purple-100 text-purple-700",
-  },
-
-  {
-    title: "Main Hall Maintenance",
-    description:
-      "Scheduled maintenance for the sound system and lighting grid in the Main Hall will take place this Tuesday from 9:00 AM to 3:00 PM. Access will be restricted.",
-    date: "Oct 08, 2023",
-    author: "Posted by Operations",
-    tag: "Internal Staff",
-    icon: Wrench,
-    color: "bg-orange-100 text-orange-700",
-  },
-
-  {
-    title: "Emergency Weather Alert",
-    description:
-      "All evening fellowships are canceled tonight due to heavy storm warnings. Please stay safe and check back for updates regarding tomorrow's morning service.",
-    date: "Oct 05, 2023",
-    author: "",
-    tag: "Urgent",
-    icon: Bell,
-    color: "bg-blue-900 text-white",
-    highlighted: true,
   },
 ];

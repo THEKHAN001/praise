@@ -3,6 +3,7 @@ import { members } from "@/data/mockData";
 import { Link, useParams } from "react-router-dom";
 
 import { CalendarDays, Mail, MapPin, Phone, Printer } from "lucide-react";
+import Tag from "@/components/ui/Tag";
 
 const attendanceHistory = [
   {
@@ -82,9 +83,9 @@ export default function MemberProfilePage() {
                   {member.name}
                 </h1>
 
-                <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-[#163E9F]">
+                <Tag className="bg-blue-100 px-3 py-1 text-xs font-semibold text-[#163E9F]">
                   {member.status}
-                </span>
+                </Tag>
               </div>
 
               <div className="flex flex-col gap-2 text-sm text-[#6B7280] sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
