@@ -1,37 +1,105 @@
-import type { AttendanceRecord, StatCardData } from "@/types/stats";
-import { UserPlus, CalendarCheck, Wallet, Megaphone, Music2, Wrench, Bell } from "lucide-react";
+import type { AttendanceRecord, StatCardMetricData } from "@/types/stats";
+import {
+  UserPlus,
+  CalendarCheck,
+  Wallet,
+  Megaphone,
+  Music2,
+  Wrench,
+  Bell,
+} from "lucide-react";
 
-export const mockDashboard: StatCardData[] = [
+export const mockDashboard: StatCardMetricData[] = [
   {
-    label: "Total Members",
     value: "24,512",
-    icon: "Users",
-    color: "blue",
     change: "+12%",
     up: true,
   },
   {
-    label: "Attendance Today",
     value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
     change: "+4.3%",
     up: true,
   },
   {
-    label: "Total Donations",
     value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
     change: "-2.1%",
     up: false,
   },
   {
-    label: "Upcoming Events",
     value: "3,290",
-    icon: "Activity",
-    color: "violet",
     change: "+8.7%",
+    up: true,
+  },
+];
+
+export const mockMemberProfile: StatCardMetricData[] = [
+  {
+    value: "24,512",
+    change: "+12%",
+    up: true,
+  },
+  {
+    value: "1,084",
+    change: "+4.3%",
+    up: true,
+  },
+];
+
+export const mockFinance: StatCardMetricData[] = [
+  {
+    value: "$42,850.00",
+    change: "+12.5% from last month",
+    up: true,
+  },
+  {
+    value: "$18,210.00",
+    change: "+5.2% from last month",
+    up: true,
+  },
+  {
+    value: "$9,400.00",
+    change: "Includes seed and building fund",
+    up: false,
+  },
+];
+
+export const mockGroups: StatCardMetricData[] = [
+  {
+    value: "124",
+    change: "+12% from last month",
+    up: true,
+  },
+  {
+    value: "1,842",
+    change: "86% Attendance rate",
+    up: true,
+  },
+  {
+    value: "48",
+    change: "Across all cells",
+    up: true,
+  },
+  {
+    value: "12",
+    change: "Scheduled for today",
+    up: true,
+  },
+];
+
+export const mockAnnoucements: StatCardMetricData[] = [
+  {
+    value: "24",
+    change: "+12%",
+    up: true,
+  },
+  {
+    value: "1,402",
+    change: "89% Reach",
+    up: true,
+  },
+  {
+    value: "08:00 AM",
+    change: "",
     up: true,
   },
 ];
@@ -158,60 +226,6 @@ export const members = [
     maritalStatus: "Maried",
     totalTithes: "₵2,100",
     attendanceRate: "74%",
-  },
-];
-
-export const mockMemberProfile: StatCardData[] = [
-  {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
-    color: "blue",
-    change: "+12%",
-    up: true,
-  },
-  {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
-    up: true,
-  },
-];
-
-export const mockFinance: StatCardData[] = [
-  {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
-    color: "blue",
-    change: "+12%",
-    up: true,
-  },
-  {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
-    up: true,
-  },
-  {
-    label: "Total Donations",
-    value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
-    change: "-2.1%",
-    up: false,
-  },
-  {
-    label: "Upcoming Events",
-    value: "3,290",
-    icon: "Activity",
-    color: "violet",
-    change: "+8.7%",
-    up: true,
   },
 ];
 
@@ -874,41 +888,6 @@ export const sermons = [
   },
 ];
 
-export const mockGroups: StatCardData[] = [
-  {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
-    color: "blue",
-    change: "+12%",
-    up: true,
-  },
-  {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
-    up: true,
-  },
-  {
-    label: "Total Donations",
-    value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
-    change: "-2.1%",
-    up: false,
-  },
-  {
-    label: "Upcoming Events",
-    value: "3,290",
-    icon: "Activity",
-    color: "violet",
-    change: "+8.7%",
-    up: true,
-  },
-];
-
 export const cellGroups = [
   {
     name: "Victory Cell",
@@ -964,33 +943,6 @@ export const cellGroups = [
     image:
       "https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop",
   },
-];
-
-export const mockAnnoucements: StatCardData[] = [
-  {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
-    color: "blue",
-    change: "+12%",
-    up: true,
-  },
-  {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
-    up: true,
-  },
-  {
-    label: "Total Donations",
-    value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
-    change: "-2.1%",
-    up: false,
-  }
 ];
 
 export const announcements = [

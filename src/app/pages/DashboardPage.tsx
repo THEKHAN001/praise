@@ -10,6 +10,29 @@ import { CalendarDays, Download, Eye } from "lucide-react";
 
 import { ResponsiveContainer, BarChart, Bar, XAxis, Tooltip } from "recharts";
 
+const dashboardStats = [
+  {
+    label: "Total Members",
+    icon: "Users" as const,
+    color: "blue" as const,
+  },
+  {
+    label: "Attendance Today",
+    icon: "ShoppingCart" as const,
+    color: "green" as const,
+  },
+  {
+    label: "Total Donations",
+    icon: "DollarSign" as const,
+    color: "amber" as const,
+  },
+  {
+    label: "Upcoming Events",
+    icon: "Activity" as const,
+    color: "violet" as const,
+  },
+];
+
 export default function DashboardPage() {
   return (
     <div className="min-h-screen bg-[#F5F7FB] px-6 py-5">
@@ -51,9 +74,9 @@ export default function DashboardPage() {
         </div>
       </div>
 
-      <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        {mockDashboard.map((stat) => (
-          <StatCard key={stat.label} {...stat} />
+      <div className="mb-6 grid gap-4 grid-flow-col auto-cols-fr">
+        {dashboardStats.map((card, index) => (
+          <StatCard key={card.label} {...card} {...mockDashboard[index]} />
         ))}
       </div>
 

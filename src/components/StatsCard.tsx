@@ -1,42 +1,56 @@
 import {
   Users,
+  Users2,
+  UserCheck,
   ShoppingCart,
   TrendingUp,
   TrendingDown,
   DollarSign,
   Activity,
+  Sparkles,
+  CalendarDays,
+  Send,
+  Eye,
   Star,
   Clock,
   BarChart2,
   Globe,
   Package,
-  Circle,
+  Banknote,
+  HandHeart,
+  Handshake,
+  Badge,
 } from "lucide-react";
 
-import type {
-  IconKey,
-  ColorKey,
-  StatCardData,
-} from "@/types/stats";
+import type { IconKey, ColorKey, StatCardData } from "@/types/stats";
 
 // ─── Icon Registry ────────────────────────────────────────────────────────────
 
 const ICON_REGISTRY = {
   Users,
+  Users2,
+  UserCheck,
   ShoppingCart,
   TrendingUp,
   TrendingDown,
   DollarSign,
   Activity,
+  Sparkles,
+  CalendarDays,
+  Send,
+  Eye,
   Star,
   Clock,
   BarChart2,
   Globe,
   Package,
+  Banknote,
+  HandHeart,
+  Handshake,
 } as const;
 
 // Fallback icon for invalid backend values
-const FALLBACK_ICON = Circle;
+const FALLBACK_ICON = Badge;
 
 // ─── Color Registry ───────────────────────────────────────────────────────────
 
@@ -53,6 +67,9 @@ const STAT_COLORS: Record<ColorKey, { iconClass: string }> = {
   violet: {
     iconClass: "text-violet-500",
   },
+  purple: {
+    iconClass: "text-purple-500",
+  },
   rose: {
     iconClass: "text-rose-500",
   },
@@ -63,7 +80,6 @@ const STAT_COLORS: Record<ColorKey, { iconClass: string }> = {
 
 const DEFAULT_STAT_COLOR = STAT_COLORS.blue;
 
-// ─── Component ────────────────────────────────────────────────────────────────
 
 export default function StatCard({
   label,
@@ -75,45 +91,29 @@ export default function StatCard({
 }: StatCardData) {
   const Icon = ICON_REGISTRY[icon as IconKey] ?? FALLBACK_ICON;
 
-  const { iconClass } =
-    STAT_COLORS[color as ColorKey] ?? DEFAULT_STAT_COLOR;
+  const { iconClass } = STAT_COLORS[color as ColorKey] ?? DEFAULT_STAT_COLOR;
 
   const ChangeIcon = up ? TrendingUp : TrendingDown;
 
   return (
     <div className="relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-5 flex flex-col gap-3">
-      
-      {/* Icon + Label */}
       <div className="flex items-center gap-2">
-        <Icon
-          size={18}
-          strokeWidth={1.75}
-          className={iconClass}
-          aria-hidden
-        />
+        <Icon size={18} strokeWidth={1.75} className={iconClass} aria-hidden />
 
-        <span className="text-sm text-gray-500">
-          {label}
-        </span>
+        <span className="text-sm text-gray-500">{label}</span>
       </div>
 
-      {/* Value */}
-      <p className="text-2xl font-medium leading-none text-gray-900">
-        {value}
-      </p>
+      <p className="text-2xl font-medium leading-none text-gray-900">{value}</p>
 
-      {/* Change */}
       <span
         className={`flex items-center gap-1 text-xs ${
           up ? "text-emerald-600" : "text-rose-600"
         }`}
       >
         <ChangeIcon size={13} aria-hidden />
-
         {change} vs last period
       </span>
 
-      {/* Watermark */}
       <Icon
         size={72}
         strokeWidth={1}
