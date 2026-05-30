@@ -1,17 +1,33 @@
 export type IconKey =
   | "Users"
+  | "Users2"
+  | "UserCheck"
   | "ShoppingCart"
   | "TrendingUp"
   | "TrendingDown"
   | "DollarSign"
   | "Activity"
+  | "Sparkles"
+  | "CalendarDays"
+  | "Send"
+  | "Eye"
   | "Star"
   | "Clock"
   | "BarChart2"
   | "Globe"
-  | "Package";
+  | "Package"
+  | "HandHeart"
+  | "Handshake"
+  | "Banknote";
 
-export type ColorKey = "blue" | "green" | "amber" | "violet" | "rose" | "cyan";
+export type ColorKey =
+  | "blue"
+  | "green"
+  | "amber"
+  | "violet"
+  | "rose"
+  | "cyan"
+  | "purple";
 
 export interface StatCardData {
   label: string;

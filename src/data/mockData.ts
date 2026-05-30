@@ -1,5 +1,13 @@
 import type { AttendanceRecord, StatCardData } from "@/types/stats";
-import { UserPlus, CalendarCheck, Wallet, Megaphone, Music2, Wrench, Bell } from "lucide-react";
+import {
+  UserPlus,
+  CalendarCheck,
+  Wallet,
+  Megaphone,
+  Music2,
+  Wrench,
+  Bell,
+} from "lucide-react";
 
 export const mockDashboard: StatCardData[] = [
   {
@@ -182,36 +190,28 @@ export const mockMemberProfile: StatCardData[] = [
 
 export const mockFinance: StatCardData[] = [
   {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
+    label: "Total Tithes (Month)",
+    value: "$42,850.00",
+    icon: "Banknote",
     color: "blue",
-    change: "+12%",
+    change: "+12.5% from last month",
     up: true,
   },
   {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
+    label: "Total Offerings (Month)",
+    value: "$18,210.00",
+    icon: "HandHeart",
+    color: "cyan",
+    change: "+5.2% from last month",
     up: true,
   },
   {
-    label: "Total Donations",
-    value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
-    change: "-2.1%",
+    label: "Other Donations",
+    value: "$9,400.00",
+    icon: "Handshake",
+    color: "cyan",
+    change: "Includes seed and building fund",
     up: false,
-  },
-  {
-    label: "Upcoming Events",
-    value: "3,290",
-    icon: "Activity",
-    color: "violet",
-    change: "+8.7%",
-    up: true,
   },
 ];
 
@@ -876,35 +876,35 @@ export const sermons = [
 
 export const mockGroups: StatCardData[] = [
   {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
+    label: "Total Groups",
+    value: "124",
+    icon: "Users2", // Great match for a group/cell structure
     color: "blue",
-    change: "+12%",
+    change: "+12% from last month",
     up: true,
   },
   {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
+    label: "Active Members",
+    value: "1,842",
+    icon: "UserCheck", // Represents active, verified members
+    color: "blue",
+    change: "86% Attendance rate",
+    up: true, // No arrow present, but text is positive/neutral
+  },
+  {
+    label: "New Conversions",
+    value: "48",
+    icon: "Sparkles", // Fits the theme of growth or "new conversions" beautifully
+    color: "purple",
+    change: "Across all cells",
     up: true,
   },
   {
-    label: "Total Donations",
-    value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
-    change: "-2.1%",
-    up: false,
-  },
-  {
-    label: "Upcoming Events",
-    value: "3,290",
-    icon: "Activity",
-    color: "violet",
-    change: "+8.7%",
+    label: "Upcoming Meetings",
+    value: "12",
+    icon: "CalendarDays", // Perfect for scheduled meetings
+    color: "amber", // Matches the brownish/orange text tone
+    change: "Scheduled for today",
     up: true,
   },
 ];
@@ -968,29 +968,29 @@ export const cellGroups = [
 
 export const mockAnnoucements: StatCardData[] = [
   {
-    label: "Total Members",
-    value: "24,512",
-    icon: "Users",
+    label: "Active Broadcasts",
+    value: "24",
+    icon: "Send", // Matches the paper airplane/telegram style icon
     color: "blue",
-    change: "+12%",
+    change: "+12%", // Badge text in top right
     up: true,
   },
   {
-    label: "Attendance Today",
-    value: "1,084",
-    icon: "ShoppingCart",
-    color: "green",
-    change: "+4.3%",
+    label: "Engagement Rate",
+    value: "1,402",
+    icon: "Eye", // Matches the open eye icon
+    color: "purple",
+    change: "89% Reach", // Badge text in top right
     up: true,
   },
   {
-    label: "Total Donations",
-    value: "$98.4k",
-    icon: "DollarSign",
-    color: "amber",
-    change: "-2.1%",
-    up: false,
-  }
+    label: "Scheduled Next",
+    value: "08:00 AM",
+    icon: "Clock", // Matches the clock icon
+    color: "amber", // Matches the orange/brown icon color
+    change: "", // No badge present on this card
+    up: true,
+  },
 ];
 
 export const announcements = [
