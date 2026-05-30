@@ -2,6 +2,7 @@ import StatCard from "@/components/StatsCard";
 import { announcements, mockAnnoucements } from "@/data/mockData";
 
 import { Calendar, Clock3, Edit, Plus, Trash2 } from "lucide-react";
+import Tag from "@/components/ui/Tag";
 
 const announcementStats = [
   {
@@ -112,9 +113,9 @@ export default function AnnoucementsPage() {
 
                 {/* Right */}
                 <div className="flex items-center gap-3">
-                  <span className="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700">
+                  <Tag className="bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700">
                     {announcement.tag}
-                  </span>
+                  </Tag>
 
                   <button className="text-gray-500 hover:text-gray-900">
                     <Edit className="h-5 w-5" />

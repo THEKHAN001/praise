@@ -8,6 +8,7 @@ import {
   Trash2,
   Upload,
 } from "lucide-react";
+import Tag from "@/components/ui/Tag";
 
 export default function SermonsPage() {
   return (
@@ -46,9 +47,9 @@ export default function SermonsPage() {
                 className="h-full w-full object-cover"
               />
 
-              <div className="absolute bottom-4 left-4 rounded-full bg-violet-600 px-3 py-1 text-xs font-semibold text-white">
+              <Tag className="bg-violet-600 px-3 py-1 text-xs font-semibold text-white">
                 FEATURED TODAY
-              </div>
+              </Tag>
             </div>
 
             {/* Content */}
@@ -105,12 +106,12 @@ export default function SermonsPage() {
             <div className="mt-6 flex flex-wrap gap-3">
               {["Faith", "Grace", "Leadership", "Marriage", "Prophecy"].map(
                 (category) => (
-                  <span
+                  <Tag
                     key={category}
-                    className="rounded-full bg-gray-100 px-4 py-2 text-sm font-medium text-blue-900"
+                    className="bg-gray-100 px-4 py-2 text-sm font-medium text-blue-900"
                   >
                     #{category}
-                  </span>
+                  </Tag>
                 ),
               )}
             </div>
@@ -183,9 +184,9 @@ export default function SermonsPage() {
 
                 {/* Category */}
                 <td className="px-6 py-5">
-                  <span className="rounded-full bg-violet-100 px-3 py-1 text-xs font-medium text-violet-700">
+                  <Tag className="bg-violet-100 px-3 py-1 text-xs font-medium text-violet-700">
                     {sermon.category}
-                  </span>
+                  </Tag>
                 </td>
 
                 {/* Actions */}

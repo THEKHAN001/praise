@@ -8,6 +8,7 @@ import {
   Search,
   UserPlus,
 } from "lucide-react";
+import Tag from "@/components/ui/Tag";
 
 export default function MembersPage() {
   const navigate = useNavigate();
@@ -102,21 +103,21 @@ export default function MembersPage() {
 
               {/* DEPARTMENT */}
               <div>
-                <span
-                  className={`rounded-full px-3 py-1 text-xs font-medium ${member.departmentColor}`}
+                <Tag
+                  className={`px-3 py-1 text-xs font-medium ${member.departmentColor}`}
                 >
                   {member.department}
-                </span>
+                </Tag>
               </div>
 
               {/* STATUS */}
               <div>
-                <span
-                  className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium ${member.statusColor}`}
+                <Tag
+                  dot
+                  className={`px-3 py-1 text-xs font-medium ${member.statusColor}`}
                 >
-                  <span className="h-2 w-2 rounded-full bg-current opacity-70" />
                   {member.status}
-                </span>
+                </Tag>
               </div>
 
               {/* ACTIONS */}

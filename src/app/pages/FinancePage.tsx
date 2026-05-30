@@ -2,6 +2,7 @@ import StatCard from "@/components/StatsCard";
 import { mockFinance, transactions } from "@/data/mockData";
 
 import { Download, Filter, MoreVertical, Plus } from "lucide-react";
+import Tag from "@/components/ui/Tag";
 
 const financeStats = [
   {
@@ -128,9 +129,9 @@ export default function FinancePage() {
                 </td>
 
                 <td className="px-6 py-4">
-                  <span className="rounded-full bg-violet-100 px-3 py-1 text-xs font-medium text-violet-700">
+                  <Tag className="bg-violet-100 px-3 py-1 text-xs font-medium text-violet-700">
                     {transaction.type}
-                  </span>
+                  </Tag>
                 </td>
 
                 <td className="px-6 py-4 text-gray-500">{transaction.date}</td>
